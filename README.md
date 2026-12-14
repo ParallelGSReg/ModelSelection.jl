@@ -1,3 +1,5 @@
+> ⚠️ **Discontinued.** Development continues in [GlobalSearchRegression.jl](https://github.com/ParallelGSReg/GlobalSearchRegression.jl) — use that for new projects. Version 1.3.6 is still installable from the Julia General registry.
+
 # ModelSelection
 
 [![][documentation-main-img]][documentation-main-url] [![][build-main-img]][build-main-url]
@@ -33,9 +35,6 @@ model = ModelSelection.load("result.jld")  # Loads the model
 
 For more detailed information about this package, its functionalities, and usage instructions, please refer to our [documentation page](https://parallelgsreg.github.io/ModelSelection.jl).
 
-## ModelSelectionGUI package
-
-ModelSelection.jl has a web server package designed to provide a user-friendly interface for utilizing the ModelSelection package. It consists of a backend and an optional frontend that offers a graphical user interface (GUI) for seamless interaction with the underlying ModelSelection functionality. package functions as an interface with ModelSelection.jl. For more details about the functionalities and features provided by ModelSelectionGUI.jl, please visit the [package repository](https://github.com/ParallelGSReg/ModelSelectionGUI.jl).
 
 ## Contributing
 
